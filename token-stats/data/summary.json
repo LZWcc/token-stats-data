@@ -1,28 +1,28 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "metric": "all",
- "total": 14357521669,
- "last7": 2677580362,
- "last30": 5233633001,
- "active_days": 206,
- "streak": 54,
- "longest_streak": 54,
+ "total": 15263050739,
+ "last7": 2450576959,
+ "last30": 5655136411,
+ "active_days": 210,
+ "streak": 58,
+ "longest_streak": 58,
  "models": {
-  "claude-opus-5-5": 5826636939,
-  "gpt-5.6-sol": 1645198557,
-  "gpt-6.2-astra": 1410949385,
+  "claude-opus-5-5": 6337757030,
+  "gpt-6.2-astra": 1693905566,
+  "gpt-5.6-sol": 1657378827,
   "gpt-6.1-sol": 1298033734,
   "gpt-5.5": 871570433,
-  "claude-sonnet-5-5": 490231739,
-  "gpt-6.2-sol": 437285562,
-  "gpt-6.1-terra": 365950854,
+  "claude-sonnet-5-5": 529438794,
+  "gpt-6.2-sol": 483574708,
+  "gpt-6.1-terra": 374786037,
   "gpt-5.6-luna": 332132657,
   "gpt-5.4": 323488467,
   "claude-sonnet-5": 278959089,
-  "gpt-6-astra": 173770994,
+  "gpt-6-astra": 178541435,
   "mimo-v2.5-pro": 149418882,
   "gpt-6-sol": 101510446,
-  "codex-auto-review": 95547439,
+  "codex-auto-review": 95718142,
   "claude-opus-5": 84068856,
   "deepseek-v4-pro": 80948157,
   "gpt-5.6-terra": 74479284,
@@ -59,8 +59,8 @@
   "claude-haiku-4-5": 11566
  },
  "agents": {
-  "claude-code": 7261219537,
-  "codex": 7096302132
+  "claude-code": 7811546683,
+  "codex": 7451504056
  },
  "daily": [
   {
@@ -1109,7 +1109,23 @@
   },
   {
    "date": "2026-11-27",
-   "total": 408383572
+   "total": 583726470
+  },
+  {
+   "date": "2026-11-28",
+   "total": 438151782
+  },
+  {
+   "date": "2026-11-29",
+   "total": 14512956
+  },
+  {
+   "date": "2026-11-30",
+   "total": 162532195
+  },
+  {
+   "date": "2026-12-01",
+   "total": 114989239
   }
  ]
 }
