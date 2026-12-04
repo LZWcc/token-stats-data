@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "metric": "all",
- "total": 15263050739,
- "last7": 2450576959,
- "last30": 5655136411,
- "active_days": 210,
- "streak": 58,
- "longest_streak": 58,
+ "total": 17499042845,
+ "last7": 2966178278,
+ "last30": 7424467126,
+ "active_days": 213,
+ "streak": 61,
+ "longest_streak": 61,
  "models": {
-  "claude-opus-5-5": 6337757030,
-  "gpt-6.2-astra": 1693905566,
+  "claude-opus-5-5": 7564292347,
+  "gpt-6.2-astra": 2538239304,
   "gpt-5.6-sol": 1657378827,
-  "gpt-6.1-sol": 1298033734,
+  "gpt-6.1-sol": 1310160742,
   "gpt-5.5": 871570433,
-  "claude-sonnet-5-5": 529438794,
-  "gpt-6.2-sol": 483574708,
+  "gpt-6.2-sol": 610725245,
+  "claude-sonnet-5-5": 533567587,
   "gpt-6.1-terra": 374786037,
   "gpt-5.6-luna": 332132657,
   "gpt-5.4": 323488467,
@@ -22,7 +22,7 @@
   "gpt-6-astra": 178541435,
   "mimo-v2.5-pro": 149418882,
   "gpt-6-sol": 101510446,
-  "codex-auto-review": 95718142,
+  "codex-auto-review": 99744968,
   "claude-opus-5": 84068856,
   "deepseek-v4-pro": 80948157,
   "gpt-5.6-terra": 74479284,
@@ -31,6 +31,7 @@
   "claude-haiku-4-5-20251001": 45821639,
   "deepseek-v4-flash": 35685515,
   "gpt-5.3-codex": 26937859,
+  "claude-haiku-5-5": 21425939,
   "claude-sonnet-4-6": 20019444,
   "gpt-5.4-mini": 12698462,
   "hy3": 9490468,
@@ -38,8 +39,7 @@
   "deepseek-v4-flash-free": 9161356,
   "tencent/hy3:free": 5519808,
   "deepseek-flash": 5159172,
-  "gpt-6-luna": 4259328,
-  "claude-haiku-5-5": 3786739,
+  "gpt-6-luna": 4310015,
   "mimo-v2.5": 3706573,
   "euromodels": 2706990,
   "grok-4.5": 1559489,
@@ -59,8 +59,8 @@
   "claude-haiku-4-5": 11566
  },
  "agents": {
-  "claude-code": 7811546683,
-  "codex": 7451504056
+  "claude-code": 9059849993,
+  "codex": 8439192852
  },
  "daily": [
   {
@@ -1125,7 +1125,19 @@
   },
   {
    "date": "2026-12-01",
-   "total": 114989239
+   "total": 689502814
+  },
+  {
+   "date": "2026-12-02",
+   "total": 273927421
+  },
+  {
+   "date": "2026-12-03",
+   "total": 414136114
+  },
+  {
+   "date": "2026-12-04",
+   "total": 973414996
   }
  ]
 }
