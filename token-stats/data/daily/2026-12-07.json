@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "input": 1583244,
+  "cache_write": 0,
+  "cache_read": 90140160,
+  "output": 316326,
+  "agents": {
+    "codex": {
+      "input": 1583244,
+      "cache_write": 0,
+      "cache_read": 90140160,
+      "output": 316326
+    }
+  },
+  "models": {
+    "gpt-6.2-sol": {
+      "input": 1583244,
+      "cache_write": 0,
+      "cache_read": 90140160,
+      "output": 316326
+    }
+  }
+}

@@ -1,9 +1,9 @@
 {
   "date": "2026-12-04",
-  "input": 18602714,
+  "input": 18622223,
   "cache_write": 2251761,
-  "cache_read": 949295356,
-  "output": 3265165,
+  "cache_read": 953570812,
+  "output": 3274657,
   "agents": {
     "claude-code": {
       "input": 2398,
@@ -12,10 +12,10 @@
       "output": 1113368
     },
     "codex": {
-      "input": 18600316,
+      "input": 18619825,
       "cache_write": 0,
-      "cache_read": 542469760,
-      "output": 2151797
+      "cache_read": 546745216,
+      "output": 2161289
     }
   },
   "models": {
@@ -50,10 +50,10 @@
       "output": 20
     },
     "gpt-6.1-sol": {
-      "input": 162557,
+      "input": 182066,
       "cache_write": 0,
-      "cache_read": 11929600,
-      "output": 34851
+      "cache_read": 16205056,
+      "output": 44343
     },
     "gpt-6.2-astra": {
       "input": 15101991,
