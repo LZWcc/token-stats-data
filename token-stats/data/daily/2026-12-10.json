@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-10",
+  "input": 9371580,
+  "cache_write": 912499,
+  "cache_read": 696422241,
+  "output": 3095024,
+  "agents": {
+    "claude-code": {
+      "input": 1304,
+      "cache_write": 912499,
+      "cache_read": 156982241,
+      "output": 409951
+    },
+    "codex": {
+      "input": 9370276,
+      "cache_write": 0,
+      "cache_read": 539440000,
+      "output": 2685073
+    }
+  },
+  "models": {
+    "claude-opus-5-5": {
+      "input": 1304,
+      "cache_write": 912499,
+      "cache_read": 156982241,
+      "output": 409951
+    },
+    "codex-auto-review": {
+      "input": 2150802,
+      "cache_write": 0,
+      "cache_read": 5559296,
+      "output": 17557
+    },
+    "gpt-6-astra": {
+      "input": 383874,
+      "cache_write": 0,
+      "cache_read": 36154112,
+      "output": 342583
+    },
+    "gpt-6.2-astra": {
+      "input": 6652680,
+      "cache_write": 0,
+      "cache_read": 487275264,
+      "output": 2275275
+    },
+    "gpt-6.2-sol": {
+      "input": 182920,
+      "cache_write": 0,
+      "cache_read": 10451328,
+      "output": 49658
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "input": 1028313,
+  "cache_write": 0,
+  "cache_read": 19720704,
+  "output": 55499,
+  "agents": {
+    "codex": {
+      "input": 1028313,
+      "cache_write": 0,
+      "cache_read": 19720704,
+      "output": 55499
+    }
+  },
+  "models": {
+    "codex-auto-review": {
+      "input": 258875,
+      "cache_write": 0,
+      "cache_read": 3084032,
+      "output": 5575
+    },
+    "gpt-6.1-terra": {
+      "input": 683076,
+      "cache_write": 0,
+      "cache_read": 15618944,
+      "output": 43687
+    },
+    "gpt-6.2-sol": {
+      "input": 86362,
+      "cache_write": 0,
+      "cache_read": 1017728,
+      "output": 6237
+    }
+  }
+}
