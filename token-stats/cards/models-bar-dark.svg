@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="365" height="274" viewBox="0 0 365 274" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
 <rect x="0.5" y="0.5" width="364" height="273" rx="6" fill="none" stroke="#3d444d"/>
-<text x="16" y="30" font-size="14" font-weight="600" fill="#f0f6fc">模型排行<tspan dx="10" font-size="12" font-weight="400" fill="#9198a1">全部时间 · 前 8 / 共 50 个</tspan></text>
+<text x="16" y="30" font-size="14" font-weight="600" fill="#f0f6fc">模型排行<tspan dx="10" font-size="12" font-weight="400" fill="#9198a1">全部时间 · 前 8 / 共 51 个</tspan></text>
 <path d="M142 58.5 h159.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-159.0 z" fill="#d97757"/>
 <text x="16" y="67.5" font-size="11" fill="#f0f6fc">claude-opus-5-5</text>
-<text x="311.0" y="67.5" font-size="11" fill="#9198a1">8.2B</text>
-<path d="M142 81.5 h61.3 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-61.3 z" fill="#10a37f"/>
-<text x="16" y="90.5" font-size="11" fill="#f0f6fc">gpt-6.2-astra</text>
-<text x="213.3" y="90.5" font-size="11" fill="#9198a1">3.3B</text>
-<path d="M142 104.5 h29.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-29.0 z" fill="#10a37f"/>
-<text x="16" y="113.5" font-size="11" fill="#f0f6fc">gpt-5.6-sol</text>
-<text x="181.0" y="113.5" font-size="11" fill="#9198a1">1.7B</text>
-<path d="M142 127.5 h22.1 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-22.1 z" fill="#10a37f"/>
-<text x="16" y="136.5" font-size="11" fill="#f0f6fc">gpt-6.1-sol</text>
-<text x="174.1" y="136.5" font-size="11" fill="#9198a1">1.3B</text>
-<path d="M142 150.5 h15.8 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-15.8 z" fill="#10a37f"/>
-<text x="16" y="159.5" font-size="11" fill="#f0f6fc">gpt-6.3-astra</text>
-<text x="167.8" y="159.5" font-size="11" fill="#9198a1">994.4M</text>
-<path d="M142 173.5 h13.3 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-13.3 z" fill="#10a37f"/>
+<text x="311.0" y="67.5" font-size="11" fill="#9198a1">8.6B</text>
+<path d="M142 81.5 h59.5 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-59.5 z" fill="#10a37f"/>
+<text x="16" y="90.5" font-size="11" fill="#f0f6fc">gpt-6.3-astra</text>
+<text x="211.5" y="90.5" font-size="11" fill="#9198a1">3.3B</text>
+<path d="M142 104.5 h58.3 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-58.3 z" fill="#10a37f"/>
+<text x="16" y="113.5" font-size="11" fill="#f0f6fc">gpt-6.2-astra</text>
+<text x="210.3" y="113.5" font-size="11" fill="#9198a1">3.3B</text>
+<path d="M142 127.5 h27.4 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-27.4 z" fill="#10a37f"/>
+<text x="16" y="136.5" font-size="11" fill="#f0f6fc">gpt-5.6-sol</text>
+<text x="179.4" y="136.5" font-size="11" fill="#9198a1">1.7B</text>
+<path d="M142 150.5 h20.9 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-20.9 z" fill="#10a37f"/>
+<text x="16" y="159.5" font-size="11" fill="#f0f6fc">gpt-6.1-sol</text>
+<text x="172.9" y="159.5" font-size="11" fill="#9198a1">1.3B</text>
+<path d="M142 173.5 h12.5 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-12.5 z" fill="#10a37f"/>
 <text x="16" y="182.5" font-size="11" fill="#f0f6fc">gpt-5.5</text>
-<text x="165.3" y="182.5" font-size="11" fill="#9198a1">871.6M</text>
-<path d="M142 196.5 h11.4 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-11.4 z" fill="#10a37f"/>
+<text x="164.5" y="182.5" font-size="11" fill="#9198a1">871.6M</text>
+<path d="M142 196.5 h10.7 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-10.7 z" fill="#10a37f"/>
 <text x="16" y="205.5" font-size="11" fill="#f0f6fc">gpt-6.2-sol</text>
-<text x="163.4" y="205.5" font-size="11" fill="#9198a1">774.3M</text>
-<path d="M142 219.5 h7.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-7.0 z" fill="#d97757"/>
+<text x="162.7" y="205.5" font-size="11" fill="#9198a1">774.3M</text>
+<path d="M142 219.5 h6.6 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-6.6 z" fill="#d97757"/>
 <text x="16" y="228.5" font-size="11" fill="#f0f6fc">claude-sonnet-5-5</text>
-<text x="159.0" y="228.5" font-size="11" fill="#9198a1">554.9M</text>
+<text x="158.6" y="228.5" font-size="11" fill="#9198a1">559.6M</text>
 <rect x="16.0" y="248" width="10" height="10" rx="2" fill="#d97757"/>
 <text x="30.0" y="257" font-size="11" fill="#9198a1">Anthropic</text>
 <rect x="103.4" y="248" width="10" height="10" rx="2" fill="#10a37f"/>

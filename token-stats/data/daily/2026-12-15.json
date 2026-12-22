@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-15",
+  "input": 258780,
+  "cache_write": 121569,
+  "cache_read": 14356563,
+  "output": 85475,
+  "agents": {
+    "claude-code": {
+      "input": 58,
+      "cache_write": 121569,
+      "cache_read": 2301437,
+      "output": 50491
+    },
+    "codex": {
+      "input": 258722,
+      "cache_write": 0,
+      "cache_read": 12055126,
+      "output": 34984
+    }
+  },
+  "models": {
+    "claude-sonnet-5-5": {
+      "input": 58,
+      "cache_write": 121569,
+      "cache_read": 2301437,
+      "output": 50491
+    },
+    "gpt-6.3-astra": {
+      "input": 258722,
+      "cache_write": 0,
+      "cache_read": 12055126,
+      "output": 34984
+    }
+  }
+}
