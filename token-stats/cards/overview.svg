@@ -91,7 +91,7 @@
 <rect x="567" y="73" width="9" height="9" rx="2" fill="#7ad3b0"/>
 <rect x="567" y="84" width="9" height="9" rx="2" fill="#b3eacb"/>
 <rect x="567" y="95" width="9" height="9" rx="2" fill="#ebeef0"/>
-<rect x="567" y="106" width="9" height="9" rx="2" fill="#3ab19b"/>
+<rect x="567" y="106" width="9" height="9" rx="2" fill="#7ad3b0"/>
 <rect x="567" y="117" width="9" height="9" rx="2" fill="#ebeef0"/>
 <rect x="567" y="128" width="9" height="9" rx="2" fill="#7ad3b0"/>
 <rect x="578" y="62" width="9" height="9" rx="2" fill="#ebeef0"/>
@@ -136,7 +136,7 @@
 <rect x="633" y="106" width="9" height="9" rx="2" fill="#128984"/>
 <rect x="633" y="117" width="9" height="9" rx="2" fill="#3ab19b"/>
 <rect x="633" y="128" width="9" height="9" rx="2" fill="#3ab19b"/>
-<rect x="644" y="62" width="9" height="9" rx="2" fill="#3ab19b"/>
+<rect x="644" y="62" width="9" height="9" rx="2" fill="#128984"/>
 <rect x="644" y="73" width="9" height="9" rx="2" fill="#128984"/>
 <rect x="644" y="84" width="9" height="9" rx="2" fill="#3ab19b"/>
 <rect x="644" y="95" width="9" height="9" rx="2" fill="#3ab19b"/>
@@ -147,7 +147,7 @@
 <rect x="655" y="73" width="9" height="9" rx="2" fill="#3ab19b"/>
 <rect x="655" y="84" width="9" height="9" rx="2" fill="#3ab19b"/>
 <rect x="655" y="95" width="9" height="9" rx="2" fill="#b3eacb"/>
-<rect x="655" y="106" width="9" height="9" rx="2" fill="#7ad3b0"/>
+<rect x="655" y="106" width="9" height="9" rx="2" fill="#b3eacb"/>
 <rect x="655" y="117" width="9" height="9" rx="2" fill="#b3eacb"/>
 <rect x="655" y="128" width="9" height="9" rx="2" fill="#3ab19b"/>
 <rect x="666" y="62" width="9" height="9" rx="2" fill="#b3eacb"/>
@@ -187,7 +187,9 @@
 <rect x="710" y="128" width="9" height="9" rx="2" fill="#128984"/>
 <rect x="721" y="62" width="9" height="9" rx="2" fill="#128984"/>
 <rect x="721" y="73" width="9" height="9" rx="2" fill="#3ab19b"/>
-<rect x="721" y="84" width="9" height="9" rx="2" fill="#b3eacb"/>
+<rect x="721" y="84" width="9" height="9" rx="2" fill="#3ab19b"/>
+<rect x="721" y="95" width="9" height="9" rx="2" fill="#3ab19b"/>
+<rect x="721" y="106" width="9" height="9" rx="2" fill="#b3eacb"/>
 <text x="657" y="157" font-size="10" text-anchor="end" fill="#59636e">少</text>
 <rect x="661" y="149" width="9" height="9" rx="2" fill="#ebeef0"/>
 <rect x="672" y="149" width="9" height="9" rx="2" fill="#b3eacb"/>
@@ -195,45 +197,45 @@
 <rect x="694" y="149" width="9" height="9" rx="2" fill="#3ab19b"/>
 <rect x="705" y="149" width="9" height="9" rx="2" fill="#128984"/>
 <text x="717" y="157" font-size="10" fill="#59636e">多</text>
-<circle cx="64" cy="105.0" r="38" fill="none" stroke="#d97757" stroke-width="14" stroke-dasharray="85.76 238.76" stroke-dashoffset="-0.00" transform="rotate(-90 64 105.0)"/>
-<circle cx="64" cy="105.0" r="38" fill="none" stroke="#10a37f" stroke-width="14" stroke-dasharray="32.17 238.76" stroke-dashoffset="-87.76" transform="rotate(-90 64 105.0)"/>
-<circle cx="64" cy="105.0" r="38" fill="none" stroke="#c0a2f5" stroke-width="14" stroke-dasharray="31.54 238.76" stroke-dashoffset="-121.93" transform="rotate(-90 64 105.0)"/>
-<circle cx="64" cy="105.0" r="38" fill="none" stroke="#ccb352" stroke-width="14" stroke-dasharray="14.92 238.76" stroke-dashoffset="-155.47" transform="rotate(-90 64 105.0)"/>
-<circle cx="64" cy="105.0" r="38" fill="none" stroke="#5dc0f6" stroke-width="14" stroke-dasharray="11.42 238.76" stroke-dashoffset="-172.39" transform="rotate(-90 64 105.0)"/>
-<circle cx="64" cy="105.0" r="38" fill="none" stroke="#c3c2b7" stroke-width="14" stroke-dasharray="50.95 238.76" stroke-dashoffset="-185.81" transform="rotate(-90 64 105.0)"/>
-<text x="64" y="108.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">23.4B</text>
+<circle cx="64" cy="105.0" r="38" fill="none" stroke="#d97757" stroke-width="14" stroke-dasharray="86.10 238.76" stroke-dashoffset="-0.00" transform="rotate(-90 64 105.0)"/>
+<circle cx="64" cy="105.0" r="38" fill="none" stroke="#10a37f" stroke-width="14" stroke-dasharray="32.21 238.76" stroke-dashoffset="-88.10" transform="rotate(-90 64 105.0)"/>
+<circle cx="64" cy="105.0" r="38" fill="none" stroke="#c0a2f5" stroke-width="14" stroke-dasharray="31.21 238.76" stroke-dashoffset="-122.31" transform="rotate(-90 64 105.0)"/>
+<circle cx="64" cy="105.0" r="38" fill="none" stroke="#ccb352" stroke-width="14" stroke-dasharray="14.76 238.76" stroke-dashoffset="-155.52" transform="rotate(-90 64 105.0)"/>
+<circle cx="64" cy="105.0" r="38" fill="none" stroke="#5dc0f6" stroke-width="14" stroke-dasharray="11.29 238.76" stroke-dashoffset="-172.28" transform="rotate(-90 64 105.0)"/>
+<circle cx="64" cy="105.0" r="38" fill="none" stroke="#c3c2b7" stroke-width="14" stroke-dasharray="51.19 238.76" stroke-dashoffset="-185.57" transform="rotate(-90 64 105.0)"/>
+<text x="64" y="108.0" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2328">23.6B</text>
 <text x="64" y="120.0" font-size="9" text-anchor="middle" fill="#59636e">tokens</text>
 <rect x="129" y="55.8" width="10" height="10" rx="2" fill="#d97757"/>
 <text x="145" y="64.8" font-size="11" fill="#1f2328">claude-opus-5-5</text>
-<text x="354" y="64.8" font-size="11" text-anchor="end" fill="#59636e">8.6B</text>
-<text x="394" y="64.8" font-size="11" text-anchor="end" fill="#59636e">36.8%</text>
+<text x="354" y="64.8" font-size="11" text-anchor="end" fill="#59636e">8.7B</text>
+<text x="394" y="64.8" font-size="11" text-anchor="end" fill="#59636e">36.9%</text>
 <rect x="129" y="73.5" width="10" height="10" rx="2" fill="#10a37f"/>
 <text x="145" y="82.5" font-size="11" fill="#1f2328">gpt-6.3-astra</text>
-<text x="354" y="82.5" font-size="11" text-anchor="end" fill="#59636e">3.3B</text>
+<text x="354" y="82.5" font-size="11" text-anchor="end" fill="#59636e">3.4B</text>
 <text x="394" y="82.5" font-size="11" text-anchor="end" fill="#59636e">14.3%</text>
 <rect x="129" y="91.2" width="10" height="10" rx="2" fill="#c0a2f5"/>
 <text x="145" y="100.2" font-size="11" fill="#1f2328">gpt-6.2-astra</text>
 <text x="354" y="100.2" font-size="11" text-anchor="end" fill="#59636e">3.3B</text>
-<text x="394" y="100.2" font-size="11" text-anchor="end" fill="#59636e">14.0%</text>
+<text x="394" y="100.2" font-size="11" text-anchor="end" fill="#59636e">13.9%</text>
 <rect x="129" y="108.8" width="10" height="10" rx="2" fill="#ccb352"/>
 <text x="145" y="117.8" font-size="11" fill="#1f2328">gpt-5.6-sol</text>
 <text x="354" y="117.8" font-size="11" text-anchor="end" fill="#59636e">1.7B</text>
-<text x="394" y="117.8" font-size="11" text-anchor="end" fill="#59636e">7.1%</text>
+<text x="394" y="117.8" font-size="11" text-anchor="end" fill="#59636e">7.0%</text>
 <rect x="129" y="126.5" width="10" height="10" rx="2" fill="#5dc0f6"/>
 <text x="145" y="135.5" font-size="11" fill="#1f2328">gpt-6.1-sol</text>
 <text x="354" y="135.5" font-size="11" text-anchor="end" fill="#59636e">1.3B</text>
 <text x="394" y="135.5" font-size="11" text-anchor="end" fill="#59636e">5.6%</text>
 <rect x="129" y="144.2" width="10" height="10" rx="2" fill="#c3c2b7"/>
 <text x="145" y="153.2" font-size="11" fill="#1f2328">其他 46 个模型</text>
-<text x="354" y="153.2" font-size="11" text-anchor="end" fill="#59636e">5.2B</text>
-<text x="394" y="153.2" font-size="11" text-anchor="end" fill="#59636e">22.2%</text>
+<text x="354" y="153.2" font-size="11" text-anchor="end" fill="#59636e">5.3B</text>
+<text x="394" y="153.2" font-size="11" text-anchor="end" fill="#59636e">22.3%</text>
 <line x1="16" y1="177.5" x2="730" y2="177.5" stroke="#ebeef0" stroke-width="1"/>
 <text x="16.0" y="200" font-size="12" fill="#59636e">近 7 天</text>
-<text x="16.0" y="224" font-size="18" font-weight="600" fill="#1f2328">2.6B</text>
+<text x="16.0" y="224" font-size="18" font-weight="600" fill="#1f2328">2.8B</text>
 <text x="194.5" y="200" font-size="12" fill="#59636e">近 30 天</text>
-<text x="194.5" y="224" font-size="18" font-weight="600" fill="#1f2328">11.6B</text>
+<text x="194.5" y="224" font-size="18" font-weight="600" fill="#1f2328">10.8B</text>
 <text x="373.0" y="200" font-size="12" fill="#59636e">活跃天数</text>
-<text x="373.0" y="224" font-size="18" font-weight="600" fill="#1f2328">231 天</text>
+<text x="373.0" y="224" font-size="18" font-weight="600" fill="#1f2328">233 天</text>
 <text x="551.5" y="200" font-size="12" fill="#59636e">连续使用</text>
-<text x="551.5" y="224" font-size="18" font-weight="600" fill="#1f2328">79 天<tspan dx="10" font-size="12" font-weight="400" fill="#59636e">最长 79 天</tspan></text>
+<text x="551.5" y="224" font-size="18" font-weight="600" fill="#1f2328">81 天<tspan dx="10" font-size="12" font-weight="400" fill="#59636e">最长 81 天</tspan></text>
 </svg>
