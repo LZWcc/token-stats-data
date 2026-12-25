@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="365" height="274" viewBox="0 0 365 274" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
 <rect x="0.5" y="0.5" width="364" height="273" rx="6" fill="none" stroke="#d1d9e0"/>
-<text x="16" y="30" font-size="14" font-weight="600" fill="#1f2328">模型排行<tspan dx="10" font-size="12" font-weight="400" fill="#59636e">全部时间 · 前 8 / 共 51 个</tspan></text>
+<text x="16" y="30" font-size="14" font-weight="600" fill="#1f2328">模型排行<tspan dx="10" font-size="12" font-weight="400" fill="#59636e">全部时间 · 前 8 / 共 52 个</tspan></text>
 <path d="M142 58.5 h159.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-159.0 z" fill="#d97757"/>
 <text x="16" y="67.5" font-size="11" fill="#1f2328">claude-opus-5-5</text>
-<text x="311.0" y="67.5" font-size="11" fill="#59636e">8.7B</text>
-<path d="M142 81.5 h59.3 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-59.3 z" fill="#10a37f"/>
+<text x="311.0" y="67.5" font-size="11" fill="#59636e">8.9B</text>
+<path d="M142 81.5 h64.7 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-64.7 z" fill="#10a37f"/>
 <text x="16" y="90.5" font-size="11" fill="#1f2328">gpt-6.3-astra</text>
-<text x="211.3" y="90.5" font-size="11" fill="#59636e">3.4B</text>
-<path d="M142 104.5 h57.5 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-57.5 z" fill="#10a37f"/>
+<text x="216.7" y="90.5" font-size="11" fill="#59636e">3.8B</text>
+<path d="M142 104.5 h56.2 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-56.2 z" fill="#10a37f"/>
 <text x="16" y="113.5" font-size="11" fill="#1f2328">gpt-6.2-astra</text>
-<text x="209.5" y="113.5" font-size="11" fill="#59636e">3.3B</text>
-<path d="M142 127.5 h27.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-27.0 z" fill="#10a37f"/>
+<text x="208.2" y="113.5" font-size="11" fill="#59636e">3.3B</text>
+<path d="M142 127.5 h26.3 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-26.3 z" fill="#10a37f"/>
 <text x="16" y="136.5" font-size="11" fill="#1f2328">gpt-5.6-sol</text>
-<text x="179.0" y="136.5" font-size="11" fill="#59636e">1.7B</text>
-<path d="M142 150.5 h20.6 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-20.6 z" fill="#10a37f"/>
+<text x="178.3" y="136.5" font-size="11" fill="#59636e">1.7B</text>
+<path d="M142 150.5 h20.1 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-20.1 z" fill="#10a37f"/>
 <text x="16" y="159.5" font-size="11" fill="#1f2328">gpt-6.1-sol</text>
-<text x="172.6" y="159.5" font-size="11" fill="#59636e">1.3B</text>
-<path d="M142 173.5 h12.3 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-12.3 z" fill="#10a37f"/>
+<text x="172.1" y="159.5" font-size="11" fill="#59636e">1.3B</text>
+<path d="M142 173.5 h12.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-12.0 z" fill="#10a37f"/>
 <text x="16" y="182.5" font-size="11" fill="#1f2328">gpt-5.5</text>
-<text x="164.3" y="182.5" font-size="11" fill="#59636e">871.6M</text>
-<path d="M142 196.5 h10.5 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-10.5 z" fill="#10a37f"/>
+<text x="164.0" y="182.5" font-size="11" fill="#59636e">871.6M</text>
+<path d="M142 196.5 h10.2 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-10.2 z" fill="#10a37f"/>
 <text x="16" y="205.5" font-size="11" fill="#1f2328">gpt-6.2-sol</text>
-<text x="162.5" y="205.5" font-size="11" fill="#59636e">774.3M</text>
-<path d="M142 219.5 h6.5 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-6.5 z" fill="#d97757"/>
+<text x="162.2" y="205.5" font-size="11" fill="#59636e">774.5M</text>
+<path d="M142 219.5 h7.0 a4.0 4.0 0 0 1 4.0 4.0 v2.0 a4.0 4.0 0 0 1 -4.0 4.0 h-7.0 z" fill="#d97757"/>
 <text x="16" y="228.5" font-size="11" fill="#1f2328">claude-sonnet-5-5</text>
-<text x="158.5" y="228.5" font-size="11" fill="#59636e">559.6M</text>
+<text x="159.0" y="228.5" font-size="11" fill="#59636e">599M</text>
 <rect x="16.0" y="248" width="10" height="10" rx="2" fill="#d97757"/>
 <text x="30.0" y="257" font-size="11" fill="#59636e">Anthropic</text>
 <rect x="103.4" y="248" width="10" height="10" rx="2" fill="#10a37f"/>

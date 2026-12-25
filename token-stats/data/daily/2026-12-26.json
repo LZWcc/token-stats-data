@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26",
+  "input": 706,
+  "cache_write": 800889,
+  "cache_read": 64470840,
+  "output": 415800,
+  "agents": {
+    "claude-code": {
+      "input": 706,
+      "cache_write": 800889,
+      "cache_read": 64470840,
+      "output": 415800
+    }
+  },
+  "models": {
+    "claude-opus-5-5": {
+      "input": 674,
+      "cache_write": 758885,
+      "cache_read": 62540064,
+      "output": 398720
+    },
+    "claude-opus-5-6": {
+      "input": 32,
+      "cache_write": 42004,
+      "cache_read": 1930776,
+      "output": 17080
+    }
+  }
+}
