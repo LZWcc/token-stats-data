@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "metric": "all",
- "total": 24641454844,
- "last7": 2148425618,
- "last30": 10692316747,
- "active_days": 235,
- "streak": 83,
+ "total": 25928844812,
+ "last7": 2458066127,
+ "last30": 10943315507,
+ "active_days": 237,
+ "streak": 2,
  "longest_streak": 83,
  "models": {
-  "claude-opus-5-5": 8901711260,
-  "gpt-6.3-astra": 3753135908,
+  "claude-opus-5-5": 9092444770,
+  "gpt-6.3-astra": 4783668374,
   "gpt-6.2-astra": 3285006309,
   "gpt-5.6-sol": 1657378827,
   "gpt-6.1-sol": 1314465199,
   "gpt-5.5": 871570433,
-  "gpt-6.2-sol": 774473280,
+  "gpt-6.2-sol": 775173836,
   "claude-sonnet-5-5": 598987117,
-  "claude-opus-5-6": 505288899,
+  "claude-opus-5-6": 570712335,
   "codex-auto-review": 464461392,
   "gpt-6.1-terra": 391299607,
   "gpt-6-astra": 363033127,
@@ -62,8 +62,8 @@
   "claude-haiku-4-5": 11566
  },
  "agents": {
-  "codex": 13672869943,
-  "claude-code": 10968584901
+  "codex": 14704102965,
+  "claude-code": 11224741847
  },
  "daily": [
   {
@@ -1228,7 +1228,19 @@
   },
   {
    "date": "2026-12-26",
-   "total": 65688235
+   "total": 806143992
+  },
+  {
+   "date": "2026-12-27",
+   "total": 0
+  },
+  {
+   "date": "2026-12-28",
+   "total": 352669758
+  },
+  {
+   "date": "2026-12-29",
+   "total": 194264453
   }
  ]
 }
