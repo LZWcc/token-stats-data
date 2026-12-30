@@ -1,23 +1,23 @@
 {
   "date": "2026-12-29",
-  "input": 4200706,
+  "input": 9394254,
   "cache_write": 0,
-  "cache_read": 189578639,
-  "output": 485108,
+  "cache_read": 405909364,
+  "output": 882146,
   "agents": {
     "codex": {
-      "input": 4200706,
+      "input": 9394254,
       "cache_write": 0,
-      "cache_read": 189578639,
-      "output": 485108
+      "cache_read": 405909364,
+      "output": 882146
     }
   },
   "models": {
     "gpt-6.3-astra": {
-      "input": 4200706,
+      "input": 9394254,
       "cache_write": 0,
-      "cache_read": 189578639,
-      "output": 485108
+      "cache_read": 405909364,
+      "output": 882146
     }
   }
 }

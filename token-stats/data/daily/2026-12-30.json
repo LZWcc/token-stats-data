@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-30",
+  "input": 5035779,
+  "cache_write": 0,
+  "cache_read": 75556722,
+  "output": 482219,
+  "agents": {
+    "agy": {
+      "input": 3225007,
+      "cache_write": 0,
+      "cache_read": 49816484,
+      "output": 311512
+    },
+    "codex": {
+      "input": 494190,
+      "cache_write": 0,
+      "cache_read": 14525134,
+      "output": 59776
+    },
+    "grok-build": {
+      "input": 1316582,
+      "cache_write": 0,
+      "cache_read": 11215104,
+      "output": 110931
+    }
+  },
+  "models": {
+    "codex-auto-review": {
+      "input": 31152,
+      "cache_write": 0,
+      "cache_read": 131187,
+      "output": 1281
+    },
+    "gemini-3.5-flash-lite": {
+      "input": 12995,
+      "cache_write": 0,
+      "cache_read": 12374,
+      "output": 556
+    },
+    "gemini-4-neon-xhigh": {
+      "input": 3212012,
+      "cache_write": 0,
+      "cache_read": 49804110,
+      "output": 310956
+    },
+    "gpt-6.1-terra": {
+      "input": 135324,
+      "cache_write": 0,
+      "cache_read": 4276605,
+      "output": 20125
+    },
+    "gpt-6.3-astra": {
+      "input": 327714,
+      "cache_write": 0,
+      "cache_read": 10117342,
+      "output": 38370
+    },
+    "grok-4.7-build": {
+      "input": 1316582,
+      "cache_write": 0,
+      "cache_read": 11215104,
+      "output": 110931
+    }
+  }
+}

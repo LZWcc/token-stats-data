@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "metric": "all",
- "total": 25928844812,
- "last7": 2458066127,
- "last30": 10943315507,
- "active_days": 237,
- "streak": 2,
+ "total": 26231840843,
+ "last7": 2632281483,
+ "last30": 11083779343,
+ "active_days": 238,
+ "streak": 3,
  "longest_streak": 83,
  "models": {
   "claude-opus-5-5": 9092444770,
-  "gpt-6.3-astra": 4783668374,
+  "gpt-6.3-astra": 5016073111,
   "gpt-6.2-astra": 3285006309,
   "gpt-5.6-sol": 1657378827,
   "gpt-6.1-sol": 1314465199,
@@ -17,8 +17,8 @@
   "gpt-6.2-sol": 775173836,
   "claude-sonnet-5-5": 598987117,
   "claude-opus-5-6": 570712335,
-  "codex-auto-review": 464461392,
-  "gpt-6.1-terra": 391299607,
+  "codex-auto-review": 464625012,
+  "gpt-6.1-terra": 395731661,
   "gpt-6-astra": 363033127,
   "gpt-5.6-luna": 332132657,
   "gpt-5.4": 323488467,
@@ -29,6 +29,7 @@
   "deepseek-v4-pro": 80948157,
   "gpt-5.6-terra": 74479284,
   "claude-opus-4-6": 70387511,
+  "gemini-4-neon-xhigh": 53327078,
   "claude-fable-5-2": 47154411,
   "claude-haiku-4-5-20251001": 45821639,
   "deepseek-v4-flash": 35685515,
@@ -36,6 +37,7 @@
   "claude-haiku-5-5": 21452917,
   "claude-sonnet-4-6": 20019444,
   "gpt-5.4-mini": 12698462,
+  "grok-4.7-build": 12642617,
   "hy3": 9490468,
   "glm-5p1": 9396995,
   "deepseek-v4-flash-free": 9161356,
@@ -58,12 +60,15 @@
   "glm-5.2": 79591,
   "dsadaskda": 44126,
   "gpt5.5": 43840,
+  "gemini-3.5-flash-lite": 25925,
   "qwen2.5:0.5b": 25193,
   "claude-haiku-4-5": 11566
  },
  "agents": {
-  "codex": 14704102965,
-  "claude-code": 11224741847
+  "codex": 14941103376,
+  "claude-code": 11224741847,
+  "agy": 53353003,
+  "grok-build": 12642617
  },
  "daily": [
   {
@@ -1240,7 +1245,11 @@
   },
   {
    "date": "2026-12-29",
-   "total": 194264453
+   "total": 416185764
+  },
+  {
+   "date": "2026-12-30",
+   "total": 81074720
   }
  ]
 }
