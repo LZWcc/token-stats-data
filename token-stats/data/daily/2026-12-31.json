@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-31",
+  "input": 545253,
+  "cache_write": 0,
+  "cache_read": 8335202,
+  "output": 85872,
+  "agents": {
+    "agy": {
+      "input": 222521,
+      "cache_write": 0,
+      "cache_read": 5237524,
+      "output": 52335
+    },
+    "codex": {
+      "input": 119058,
+      "cache_write": 0,
+      "cache_read": 1257294,
+      "output": 9552
+    },
+    "grok-build": {
+      "input": 203674,
+      "cache_write": 0,
+      "cache_read": 1840384,
+      "output": 23985
+    }
+  },
+  "models": {
+    "gemini-helium-medium": {
+      "input": 222521,
+      "cache_write": 0,
+      "cache_read": 5237524,
+      "output": 52335
+    },
+    "gpt-6.3-astra": {
+      "input": 119058,
+      "cache_write": 0,
+      "cache_read": 1257294,
+      "output": 9552
+    },
+    "grok-4.7-build": {
+      "input": 203674,
+      "cache_write": 0,
+      "cache_read": 1840384,
+      "output": 23985
+    }
+  }
+}
